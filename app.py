@@ -53,7 +53,7 @@ if "riwayat" not in st.session_state:
 
 # Sidebar
 with st.sidebar:
-    st.title("🏥 SehatCloud")
+    st.title("🩺 SuciSehatCloud")
     st.caption("Healthcare System")
     menu = st.radio(
         "Navigasi",
@@ -65,7 +65,7 @@ if menu == "Beranda":
 
     st.markdown("""
     <div class="hero">
-        <h1>Selamat Datang di SehatCloud</h1>
+        <h1>Selamat Datang di SuciSehatCloud</h1>
         <p>
         Layanan konsultasi kesehatan berbasis Cloud Computing
         yang mudah diakses melalui laptop dan smartphone.
@@ -79,7 +79,7 @@ if menu == "Beranda":
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.info("👨‍⚕️ Konsultasi Kesehatan")
+        st.info("👩🏻‍⚕️ Konsultasi Kesehatan")
         st.write("Kirim keluhan melalui formulir konsultasi.")
 
     with col2:
@@ -99,7 +99,7 @@ if menu == "Beranda":
 # Halaman Konsultasi
 elif menu == "Konsultasi":
 
-    st.title("👨‍⚕️ Konsultasi Kesehatan")
+    st.title("👩🏻‍⚕️ Konsultasi Kesehatan")
 
     st.warning(
         "Gunakan data simulasi. Jangan masukkan "
@@ -138,7 +138,7 @@ elif menu == "Riwayat":
 # Halaman Tentang
 elif menu == "Tentang":
 
-    st.title("☁️ Tentang SehatCloud")
+    st.title("☁️ Tentang SuciSehatCloud")
 
     st.write(
         "SehatCloud merupakan sistem konsultasi kesehatan "
