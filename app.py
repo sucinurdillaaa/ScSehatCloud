@@ -1,8 +1,8 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="SehatCloud",
-    page_icon="🏥",
+    page_title="SuciSehatCloud",
+    page_icon="🩺",
     layout="wide"
 )
 
