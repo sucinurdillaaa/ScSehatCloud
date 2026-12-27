@@ -1,0 +1,1 @@
+Prototipe pasien. Jalankan pip install -r requirements.txt lalu python app.py. Lokal memakai SQLite. Untuk Render, hubungkan PostgreSQL melalui DATABASE_URL, set SECRET_KEY acak, dan jalankan migrasi/inisialisasi tabel sebelum start. Belum diuji, belum ada dokter/admin. Jangan gunakan data medis nyata.
